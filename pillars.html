@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Five Pillars of Islam</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #f0f9f6, #ffffff);
+      color: #1d3c34;
+      margin: 0;
+      padding: 0;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      animation: fadeIn 1.2s ease;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #0b5e4b;
+      margin-bottom: 15px;
+    }
+
+    p.description {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      font-size: 1.1rem;
+      color: #3b5e58;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .pillar-card {
+      background: #ffffff;
+      border: 2px solid #c6ebe3;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.06);
+      transition: transform 0.2s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-5px);
+      background: #ecfaf6;
+    }
+
+    .pillar-title {
+      font-size: 1.5rem;
+      color: #128065;
+      margin-bottom: 8px;
+    }
+
+    .pillar-urdu {
+      font-size: 1.1rem;
+      font-family: 'Noto Nastaliq Urdu', serif;
+      direction: rtl;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .pillar-description {
+      font-size: 1rem;
+      color: #444;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 480px) {
+      h2 { font-size: 2rem; }
+    }
+    .read-more-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.read-more-btn {
+  background-color: #16845b;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.read-more-btn:hover {
+  background-color: #0f4c4c;
+  transform: translateY(-2px);
+}
+.read-more-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.read-more-btn {
+  background-color: #16845b;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.read-more-btn:hover {
+  background-color: #0f4c4c;
+  transform: translateY(-2px);
+}
+
+  </style>
+</head>
+<body>
+  <section class="section">
+    <h2>Five Pillars of Islam</h2>
+    <p class="description">These are the foundation of every Muslim’s faith and practice, paired with their Urdu translations.</p>
+    <div class="pillars-grid">
+
+      <div class="pillar-card">
+        <div class="pillar-title">🕋 Shahadah</div>
+        <div class="pillar-urdu"><strong>شہادت</strong></div>
+        <div class="pillar-description">Declaration of faith — believing and testifying that there is no god but Allah, and Muhammad ﷺ is His messenger.</div>
+        <div class="pillar-urdu">اللہ کے سوا کوئی معبود نہیں، محمد ﷺ اللہ کے رسول ہیں — اس پر ایمان لانا اور گواہی دینا۔</div>
+      </div>
+    
+      <div class="pillar-card">
+        <div class="pillar-title">🕌 Salah</div>
+        <div class="pillar-urdu"><strong>نماز</strong></div>
+        <div class="pillar-description">Performing the five daily prayers at prescribed times with sincerity and humility.</div>
+        <div class="pillar-urdu">پانچ وقت کی نمازوں کو وقت پر خلوص اور عاجزی کے ساتھ ادا کرنا۔</div>
+      </div>
+    
+      <div class="pillar-card">
+        <div class="pillar-title">💰 Zakat</div>
+        <div class="pillar-urdu"><strong>زکوٰۃ</strong></div>
+        <div class="pillar-description">Giving a portion of one’s wealth to those in need, purifying one’s income and soul.</div>
+        <div class="pillar-urdu">اپنی آمدنی کا کچھ حصہ مستحقین کو دینا، تاکہ مال پاک ہو اور روح کی پاکیزگی ہو۔</div>
+      </div>
+    
+      <div class="pillar-card">
+        <div class="pillar-title">🌙 Sawm</div>
+        <div class="pillar-urdu"><strong>روزہ</strong></div>
+        <div class="pillar-description">Fasting during the month of Ramadan — abstaining from food, drink, and desires from dawn to sunset.</div>
+        <div class="pillar-urdu">رمضان کے مہینے میں روزہ رکھنا — فجر سے مغرب تک کھانے، پینے اور خواہشات سے پرہیز کرنا۔</div>
+      </div>
+    
+      <div class="pillar-card">
+        <div class="pillar-title">🕋 Hajj</div>
+        <div class="pillar-urdu"><strong>حج</strong></div>
+        <div class="pillar-description">Pilgrimage to the holy city of Makkah once in a lifetime if physically and financially able.</div>
+        <div class="pillar-urdu">زندگی میں ایک بار خانہ کعبہ کا حج کرنا اگر مالی اور جسمانی استطاعت ہو۔</div>
+      </div>
+    
+    </div>
+    <div class="read-more-wrapper">
+  <a href="https://www.islamic-relief.org.uk/resources/knowledge-base/five-pillars-of-islam/" class="read-more-btn">Read More</a>
+</div>
+ <div class="read-more-wrapper">
+  <a href="index.html" class="read-more-btn">Back To Home</a>
+</div>
+
+  </section>
+</body>
+</html>
